@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<plots>
+  <plot id="1" filename="RadialView" color_by="material" type="slice" basis="xy">
+    <pixels>400 400</pixels>
+    <origin>0.0 0.0 0.0</origin>
+    <width>9.051644939024055 9.051644939024055</width>
+  </plot>
+</plots>

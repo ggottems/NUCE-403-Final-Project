@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<materials>
+  <material id="1" name="Graphite Matrix/Shell">
+    <density value="1.7" units="g/cm3"/>
+    <nuclide name="C12" ao="0.988922"/>
+    <nuclide name="C13" ao="0.011078"/>
+    <sab name="c_Graphite"/>
+  </material>
+  <material id="2" name="Helium Coolant">
+    <density value="0.004" units="g/cm3"/>
+    <nuclide name="He3" ao="2e-06"/>
+    <nuclide name="He4" ao="0.999998"/>
+  </material>
+  <material id="14" name="Homogenized Pebble Core" depletable="true">
+    <density value="2.0714926060462453" units="g/cm3"/>
+    <nuclide name="U234" ao="1.8161379788349052e-05"/>
+    <nuclide name="U235" ao="0.00203189681734725"/>
+    <nuclide name="U238" ao="0.008124818928395245"/>
+    <nuclide name="U236" ao="9.307063376007795e-06"/>
+    <nuclide name="O16" ao="0.02031990388209554"/>
+    <nuclide name="O17" ao="7.719611615191395e-06"/>
+    <nuclide name="O18" ao="4.074488410297854e-05"/>
+    <nuclide name="C12" ao="0.9273963011771579"/>
+    <nuclide name="C13" ao="0.010388783164335058"/>
+    <nuclide name="Si28" ao="0.02920209615999281"/>
+    <nuclide name="Si29" ao="0.0014827991233693095"/>
+    <nuclide name="Si30" ao="0.0009774678084243965"/>
+    <sab name="c_Graphite"/>
+  </material>
+</materials>
