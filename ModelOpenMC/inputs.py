@@ -4,7 +4,7 @@
 
 import openmc
 
-xs_path = '/home/jpontes/xs_libraries/endfb-viii.0-hdf5/cross_sections.xml' # path to cross section library
+xs_path = "/mnt/c/Users/guigo/OneDrive/Documentos/PennState/OpenMC/endfb80/endfb-viii.0-hdf5/cross_sections.xml" # path to cross section library
 
 # TRISO
 
@@ -29,9 +29,21 @@ pebble_diameter = 6 # cm
 
 # CORE 
 
-core_cylinder_radius = 130 #
+core_cylinder_radius = 126 #
 core_outer_radius = 150 
-core_height = 200 #84 #cm
+core_height = 250 #84 #cm
+
+# Illustrative dimensions for the neutronics model
+vessel_wall_thickness = 4.0
+vessel_endcap_thickness = 4.0
+axial_reflector_thickness = 20.0
+
+reflector_radius = core_outer_radius - vessel_wall_thickness
+reflector_bottom = -axial_reflector_thickness
+reflector_top = core_height + axial_reflector_thickness
+
+vessel_bottom = reflector_bottom - vessel_endcap_thickness
+vessel_top = reflector_top + vessel_endcap_thickness
 
 #    MATERIALS
 
@@ -86,6 +98,36 @@ graphite_low.set_density('g/cm3', 1.41)
 graphite_low.temperature = T_avg
 graphite_low.add_s_alpha_beta('c_Graphite') #for crystalline graphite;;
 materials_list.append(graphite_low)
+
+# Stainless steel 316H: representative composition by weight
+ss316h = openmc.Material(name="SS316H vessel")
+
+steel_weight_fractions = {
+    "Fe": 0.6690,
+    "Cr": 0.1700,
+    "Ni": 0.1200,
+    "Mo": 0.0250,
+    "Mn": 0.0100,
+    "Si": 0.0050,
+    "C":  0.0007,
+    "P":  0.0002,
+    "S":  0.0001,
+}
+
+for element, fraction in steel_weight_fractions.items():
+    ss316h.add_element(element, fraction, percent_type="wo")
+
+ss316h.set_density("g/cm3", 8.0)
+ss316h.temperature = T_avg
+
+# ET-10 reflector: idealized pure-carbon material
+reflector_graphite = openmc.Material(name="ET-10 graphite reflector")
+reflector_graphite.add_element("C", 1.0)
+reflector_graphite.set_density("g/cm3", 1.75)
+reflector_graphite.temperature = T_avg
+reflector_graphite.add_s_alpha_beta("c_Graphite")
+
+materials_list.extend([ss316h, reflector_graphite])
 
 #FLiBe
 '''
