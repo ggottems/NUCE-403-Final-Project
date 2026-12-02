@@ -1,66 +1,14 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <geometry>
-  <cell id="1" name="Pebble Core 0" material="14" region="-7 -2 1 -4 3 -6 5" universe="1"/>
-  <cell id="2" name="Pebble Shell 0" material="1" region="7 -8 -2 1 -4 3 -6 5" universe="1"/>
-  <cell id="3" name="Pebble Core 1" material="14" region="-9 -2 1 -4 3 -6 5" universe="1"/>
-  <cell id="4" name="Pebble Shell 1" material="1" region="9 -10 -2 1 -4 3 -6 5" universe="1"/>
-  <cell id="5" name="Pebble Core 2" material="14" region="-11 -2 1 -4 3 -6 5" universe="1"/>
-  <cell id="6" name="Pebble Shell 2" material="1" region="11 -12 -2 1 -4 3 -6 5" universe="1"/>
-  <cell id="7" name="Pebble Core 3" material="14" region="-13 -2 1 -4 3 -6 5" universe="1"/>
-  <cell id="8" name="Pebble Shell 3" material="1" region="13 -14 -2 1 -4 3 -6 5" universe="1"/>
-  <cell id="9" name="Pebble Core 4" material="14" region="-15 -2 1 -4 3 -6 5" universe="1"/>
-  <cell id="10" name="Pebble Shell 4" material="1" region="15 -16 -2 1 -4 3 -6 5" universe="1"/>
-  <cell id="11" name="Pebble Core 5" material="14" region="-17 -2 1 -4 3 -6 5" universe="1"/>
-  <cell id="12" name="Pebble Shell 5" material="1" region="17 -18 -2 1 -4 3 -6 5" universe="1"/>
-  <cell id="13" name="Pebble Core 6" material="14" region="-19 -2 1 -4 3 -6 5" universe="1"/>
-  <cell id="14" name="Pebble Shell 6" material="1" region="19 -20 -2 1 -4 3 -6 5" universe="1"/>
-  <cell id="15" name="Pebble Core 7" material="14" region="-21 -2 1 -4 3 -6 5" universe="1"/>
-  <cell id="16" name="Pebble Shell 7" material="1" region="21 -22 -2 1 -4 3 -6 5" universe="1"/>
-  <cell id="17" name="Pebble Core 8" material="14" region="-23 -2 1 -4 3 -6 5" universe="1"/>
-  <cell id="18" name="Pebble Shell 8" material="1" region="23 -24 -2 1 -4 3 -6 5" universe="1"/>
-  <cell id="19" name="Pebble Core 9" material="14" region="-25 -2 1 -4 3 -6 5" universe="1"/>
-  <cell id="20" name="Pebble Shell 9" material="1" region="25 -26 -2 1 -4 3 -6 5" universe="1"/>
-  <cell id="21" name="Pebble Core 10" material="14" region="-27 -2 1 -4 3 -6 5" universe="1"/>
-  <cell id="22" name="Pebble Shell 10" material="1" region="27 -28 -2 1 -4 3 -6 5" universe="1"/>
-  <cell id="23" name="Pebble Core 11" material="14" region="-29 -2 1 -4 3 -6 5" universe="1"/>
-  <cell id="24" name="Pebble Shell 11" material="1" region="29 -30 -2 1 -4 3 -6 5" universe="1"/>
-  <cell id="25" name="Pebble Core 12" material="14" region="-31 -2 1 -4 3 -6 5" universe="1"/>
-  <cell id="26" name="Pebble Shell 12" material="1" region="31 -32 -2 1 -4 3 -6 5" universe="1"/>
-  <cell id="27" name="Pebble Core 13" material="14" region="-33 -2 1 -4 3 -6 5" universe="1"/>
-  <cell id="28" name="Pebble Shell 13" material="1" region="33 -34 -2 1 -4 3 -6 5" universe="1"/>
-  <cell id="29" name="Coolant" material="2" region="-2 1 -4 3 -6 5 8 10 12 14 16 18 20 22 24 26 28 30 32 34" universe="1"/>
-  <surface id="1" type="x-plane" boundary="reflective" coeffs="-4.525822469512027"/>
-  <surface id="2" type="x-plane" boundary="reflective" coeffs="4.525822469512027"/>
-  <surface id="3" type="y-plane" boundary="reflective" coeffs="-4.525822469512027"/>
-  <surface id="4" type="y-plane" boundary="reflective" coeffs="4.525822469512027"/>
-  <surface id="5" type="z-plane" boundary="reflective" coeffs="-4.525822469512027"/>
-  <surface id="6" type="z-plane" boundary="reflective" coeffs="4.525822469512027"/>
-  <surface id="7" type="sphere" coeffs="-4.525822469512027 -4.525822469512027 -4.525822469512027 2.5"/>
-  <surface id="8" type="sphere" coeffs="-4.525822469512027 -4.525822469512027 -4.525822469512027 3.0"/>
-  <surface id="9" type="sphere" coeffs="-4.525822469512027 -4.525822469512027 4.525822469512027 2.5"/>
-  <surface id="10" type="sphere" coeffs="-4.525822469512027 -4.525822469512027 4.525822469512027 3.0"/>
-  <surface id="11" type="sphere" coeffs="-4.525822469512027 4.525822469512027 -4.525822469512027 2.5"/>
-  <surface id="12" type="sphere" coeffs="-4.525822469512027 4.525822469512027 -4.525822469512027 3.0"/>
-  <surface id="13" type="sphere" coeffs="-4.525822469512027 4.525822469512027 4.525822469512027 2.5"/>
-  <surface id="14" type="sphere" coeffs="-4.525822469512027 4.525822469512027 4.525822469512027 3.0"/>
-  <surface id="15" type="sphere" coeffs="4.525822469512027 -4.525822469512027 -4.525822469512027 2.5"/>
-  <surface id="16" type="sphere" coeffs="4.525822469512027 -4.525822469512027 -4.525822469512027 3.0"/>
-  <surface id="17" type="sphere" coeffs="4.525822469512027 -4.525822469512027 4.525822469512027 2.5"/>
-  <surface id="18" type="sphere" coeffs="4.525822469512027 -4.525822469512027 4.525822469512027 3.0"/>
-  <surface id="19" type="sphere" coeffs="4.525822469512027 4.525822469512027 -4.525822469512027 2.5"/>
-  <surface id="20" type="sphere" coeffs="4.525822469512027 4.525822469512027 -4.525822469512027 3.0"/>
-  <surface id="21" type="sphere" coeffs="4.525822469512027 4.525822469512027 4.525822469512027 2.5"/>
-  <surface id="22" type="sphere" coeffs="4.525822469512027 4.525822469512027 4.525822469512027 3.0"/>
-  <surface id="23" type="sphere" coeffs="4.525822469512027 0.0 0.0 2.5"/>
-  <surface id="24" type="sphere" coeffs="4.525822469512027 0.0 0.0 3.0"/>
-  <surface id="25" type="sphere" coeffs="-4.525822469512027 0.0 0.0 2.5"/>
-  <surface id="26" type="sphere" coeffs="-4.525822469512027 0.0 0.0 3.0"/>
-  <surface id="27" type="sphere" coeffs="0.0 4.525822469512027 0.0 2.5"/>
-  <surface id="28" type="sphere" coeffs="0.0 4.525822469512027 0.0 3.0"/>
-  <surface id="29" type="sphere" coeffs="0.0 -4.525822469512027 0.0 2.5"/>
-  <surface id="30" type="sphere" coeffs="0.0 -4.525822469512027 0.0 3.0"/>
-  <surface id="31" type="sphere" coeffs="0.0 0.0 4.525822469512027 2.5"/>
-  <surface id="32" type="sphere" coeffs="0.0 0.0 4.525822469512027 3.0"/>
-  <surface id="33" type="sphere" coeffs="0.0 0.0 -4.525822469512027 2.5"/>
-  <surface id="34" type="sphere" coeffs="0.0 0.0 -4.525822469512027 3.0"/>
+  <cell id="1" name="Pebble Core" material="14" region="-1" universe="1"/>
+  <cell id="2" name="Pebble Shell" material="1" region="1 -2" universe="1"/>
+  <cell id="3" name="Coolant" material="2" region="2 -4 3 -6 5 -8 7" universe="1"/>
+  <surface id="1" type="sphere" coeffs="0.0 0.0 0.0 2.7"/>
+  <surface id="2" type="sphere" coeffs="0.0 0.0 0.0 3"/>
+  <surface id="3" type="x-plane" boundary="reflective" coeffs="-5.0"/>
+  <surface id="4" type="x-plane" boundary="reflective" coeffs="5.0"/>
+  <surface id="5" type="y-plane" boundary="reflective" coeffs="-5.0"/>
+  <surface id="6" type="y-plane" boundary="reflective" coeffs="5.0"/>
+  <surface id="7" type="z-plane" boundary="reflective" coeffs="-5.0"/>
+  <surface id="8" type="z-plane" boundary="reflective" coeffs="5.0"/>
 </geometry>
