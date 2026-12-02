@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<settings>
+  <run_mode>eigenvalue</run_mode>
+  <particles>1000000</particles>
+  <batches>550</batches>
+  <inactive>50</inactive>
+  <source type="independent" strength="1.0" particle="neutron">
+    <space type="box">
+      <parameters>-3.5921476745623533 -3.5921476745623533 -3.5921476745623533 3.5921476745623533 3.5921476745623533 3.5921476745623533</parameters>
+    </space>
+  </source>
+  <temperature_default>900.0</temperature_default>
+  <temperature_method>interpolation</temperature_method>
+</settings>
