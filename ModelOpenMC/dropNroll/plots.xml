@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<plots>
+  <plot id="3" filename="plot_xs_half_height" color_by="cell" type="slice" basis="xy">
+    <pixels>5000 5000</pixels>
+    <origin>0.0 0.0 114.0</origin>
+    <width>300.0 300.0</width>
+  </plot>
+</plots>

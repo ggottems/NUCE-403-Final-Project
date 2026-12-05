@@ -8,3 +8,9 @@ PackingPebbles/DEM/pb50k_8inlet_history.csv
 PackingPebbles/DEM/pb50k_8inlet_releases.csv
 PackingPebbles/DEM/*.bak-*
 PackingPebbles/dropNroll/old/
+# Python caches and generated OpenMC simulation exports
+__pycache__/
+*.py[cod]
+ModelOpenMC/**/statepoint.*.h5
+ModelOpenMC/**/summary.h5
+ModelOpenMC/**/geometry.xml

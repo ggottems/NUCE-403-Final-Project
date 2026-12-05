@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<settings>
+  <run_mode>eigenvalue</run_mode>
+  <particles>100000</particles>
+  <batches>150</batches>
+  <inactive>50</inactive>
+  <generations_per_batch>1</generations_per_batch>
+  <source type="independent" strength="1.0" particle="neutron">
+    <space type="cylindrical" origin="0.0 0.0 0.0">
+      <r type="powerlaw" parameters="0 126 1"/>
+      <phi type="uniform" parameters="0 6.283185307179586"/>
+      <z type="uniform" parameters="0 200"/>
+    </space>
+    <angle type="isotropic"/>
+    <energy type="watt" parameters="988000.0 2.249e-06"/>
+    <constraints>
+      <fissionable>true</fissionable>
+    </constraints>
+  </source>
+  <energy_mode>continuous-energy</energy_mode>
+  <photon_transport>false</photon_transport>
+  <entropy_mesh>1</entropy_mesh>
+  <mesh id="1" name="Entropy Mesh">
+    <dimension>10 10 50</dimension>
+    <lower_left>-126 -126 0</lower_left>
+    <upper_right>126 126 250</upper_right>
+  </mesh>
+  <temperature_default>893.15</temperature_default>
+  <temperature_method>interpolation</temperature_method>
+  <temperature_multipole>false</temperature_multipole>
+  <temperature_range>250 2500</temperature_range>
+  <resonance_scattering>
+    <enable>true</enable>
+    <method>rvs</method>
+    <energy_min>0.01</energy_min>
+    <energy_max>1000.0</energy_max>
+  </resonance_scattering>
+  <material_cell_offsets>false</material_cell_offsets>
+</settings>
