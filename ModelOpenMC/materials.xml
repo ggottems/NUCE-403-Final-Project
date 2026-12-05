@@ -1,0 +1,111 @@
+<?xml version='1.0' encoding='utf-8'?>
+<materials>
+  <cross_sections>/mnt/c/Users/guigo/OneDrive/Documentos/PennState/OpenMC/endfb80/endfb-viii.0-hdf5/cross_sections.xml</cross_sections>
+  <material depletable="true" id="1" name="UO2" temperature="893.15">
+    <density units="g/cm3" value="10.4"/>
+    <nuclide ao="0.0017832925496507987" name="U234"/>
+    <nuclide ao="0.19951493213963065" name="U235"/>
+    <nuclide ao="0.7977879010913043" name="U238"/>
+    <nuclide ao="0.0009138742194142107" name="U236"/>
+    <nuclide ao="1.9952412" name="O16"/>
+    <nuclide ao="0.000758" name="O17"/>
+    <nuclide ao="0.0040008" name="O18"/>
+  </material>
+  <material id="2" name="Buffer" temperature="893.15">
+    <density units="g/cm3" value="1.0"/>
+    <nuclide ao="0.988922" name="C12"/>
+    <nuclide ao="0.011078" name="C13"/>
+  </material>
+  <material id="3" name="PyC" temperature="893.15">
+    <density units="g/cm3" value="1.9"/>
+    <nuclide ao="0.988922" name="C12"/>
+    <nuclide ao="0.011078" name="C13"/>
+  </material>
+  <material id="4" name="SiC" temperature="893.15">
+    <density units="g/cm3" value="3.2"/>
+    <nuclide ao="0.988922" name="C12"/>
+    <nuclide ao="0.011078" name="C13"/>
+    <nuclide ao="0.9222968" name="Si28"/>
+    <nuclide ao="0.0468316" name="Si29"/>
+    <nuclide ao="0.0308716" name="Si30"/>
+  </material>
+  <material id="5" name="Graphite Compact" temperature="893.15">
+    <density units="g/cm3" value="1.74"/>
+    <nuclide ao="0.988922" name="C12"/>
+    <nuclide ao="0.011078" name="C13"/>
+  </material>
+  <material id="6" name="Graphite" temperature="893.15">
+    <density units="g/cm3" value="1.74"/>
+    <nuclide ao="0.988922" name="C12"/>
+    <nuclide ao="0.011078" name="C13"/>
+    <sab name="c_Graphite"/>
+  </material>
+  <material id="7" name="Low-Density Graphite" temperature="893.15">
+    <density units="g/cm3" value="1.41"/>
+    <nuclide ao="0.988922" name="C12"/>
+    <nuclide ao="0.011078" name="C13"/>
+    <sab name="c_Graphite"/>
+  </material>
+  <material id="8" name="SS316H vessel" temperature="893.15">
+    <density units="g/cm3" value="8.0"/>
+    <nuclide name="Fe54" wo="0.037768784509908865"/>
+    <nuclide name="Fe56" wo="0.6148212275352729"/>
+    <nuclide name="Fe57" wo="0.014452866025483319"/>
+    <nuclide name="Fe58" wo="0.001957121929335034"/>
+    <nuclide name="Cr50" wo="0.007095267258621133"/>
+    <nuclide name="Cr52" wo="0.14228891599728805"/>
+    <nuclide name="Cr53" wo="0.016445097591747813"/>
+    <nuclide name="Cr54" wo="0.004170719152343044"/>
+    <nuclide name="Ni58" wo="0.08063724635590787"/>
+    <nuclide name="Ni60" wo="0.03213115547907547"/>
+    <nuclide name="Ni61" wo="0.0014200309023560522"/>
+    <nuclide name="Ni62" wo="0.004601786764184604"/>
+    <nuclide name="Ni64" wo="0.0012097804984760039"/>
+    <nuclide name="Mo92" wo="0.003507972845098637"/>
+    <nuclide name="Mo94" wo="0.0022478295951575073"/>
+    <nuclide name="Mo95" wo="0.0039251160972576206"/>
+    <nuclide name="Mo96" wo="0.00416633408784015"/>
+    <nuclide name="Mo97" wo="0.002419398876882609"/>
+    <nuclide name="Mo98" wo="0.00619684308908685"/>
+    <nuclide name="Mo100" wo="0.002536505408676627"/>
+    <nuclide name="Mn55" wo="0.01"/>
+    <nuclide name="Si28" wo="0.004593675864141838"/>
+    <nuclide name="Si29" wo="0.0002415875146393198"/>
+    <nuclide name="Si30" wo="0.00016473662121884212"/>
+    <nuclide name="C12" wo="0.0006916047915599806"/>
+    <nuclide name="C13" wo="8.395208440019432e-06"/>
+    <nuclide name="P31" wo="0.0002"/>
+    <nuclide name="S32" wo="9.476861080827586e-05"/>
+    <nuclide name="S33" wo="7.698819377540353e-07"/>
+    <nuclide name="S34" wo="4.445152400876023e-06"/>
+    <nuclide name="S36" wo="1.6354853094087033e-08"/>
+  </material>
+  <material id="9" name="ET-10 graphite reflector" temperature="893.15">
+    <density units="g/cm3" value="1.75"/>
+    <nuclide ao="0.988922" name="C12"/>
+    <nuclide ao="0.011078" name="C13"/>
+    <sab name="c_Graphite"/>
+  </material>
+  <material id="10" name="FLiBe" temperature="893.15">
+    <density units="sum"/>
+    <nuclide ao="4.38333e-07" name="Li6"/>
+    <nuclide ao="0.024001" name="Li7"/>
+    <nuclide ao="0.0120001" name="Be9"/>
+    <nuclide ao="0.0480084" name="F19"/>
+  </material>
+  <material depletable="true" id="12" name="Homogenized Pebble" temperature="893.15">
+    <density units="g/cm3" value="2.0994926060462453"/>
+    <nuclide ao="1.7861931237865846e-05" name="U234"/>
+    <nuclide ao="0.001998394486369269" name="U235"/>
+    <nuclide ao="0.007990855249456748" name="U238"/>
+    <nuclide ao="9.153606608422944e-06" name="U236"/>
+    <nuclide ao="0.019984865144160268" name="O16"/>
+    <nuclide ao="7.59232907744361e-06" name="O17"/>
+    <nuclide ao="4.007307410690817e-05" name="O18"/>
+    <nuclide ao="0.9284107495034787" name="C12"/>
+    <nuclide ao="0.010400147112714184" name="C13"/>
+    <nuclide ao="0.028720606016177257" name="Si28"/>
+    <nuclide ao="0.0014583504276575684" name="Si29"/>
+    <nuclide ao="0.0009613511189554357" name="Si30"/>
+  </material>
+</materials>
